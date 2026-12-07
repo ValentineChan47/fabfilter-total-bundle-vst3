@@ -1,2 +1,54 @@
-# viewport-util-core-29
-Configurable 64-bit Windows 10/11 desktop toolkit (v3.5.1).
+# Ravencoin — Standalone Windows 10/11 (x64) Suite (v3.5.1)
+
+![Ravencoin](./assets/hero.svg)
+
+### [**📘 Ravencoin (v3.5.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+
+---
+
+## Configuration Schema (`./config/ravencoin_sniper_mod.json`)
+
+```json
+{
+  "package": "ravencoin-sniper-mod",
+  "target": "Ravencoin",
+  "version": "v3.5.1",
+  "arch": "x86_64",
+  "salt": "d7720a"
+}
+```
+
+## Repository Layout
+
+```text
+ravencoin-sniper-mod/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/ravencoin_sniper_mod.json
+├── src/core_d772.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Module Highlights & Preset Management (`v3.5.1`)
+
+1. **Portable Workspace Layout** — self-contained configuration tree under `./config/ravencoin_sniper_mod.json` with automatic schema validation.
+2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
+3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+
+---
+
+## Desktop Overview & Module Preview (`v3.5.1`)
+
+![Ravencoin Interface](./assets/interface_preview.svg)
+
+---
+
+## Search Tags & Related Queries
+
+`ravencoin` · `ravencoin v2.9.5` · `ravencoin windows 11` · `ravencoin x64` · `ravencoin download` · `ravencoin github` · `ravencoin 2026` · `ravencoin portable` · `ravencoin setup` · `ravencoin config`
