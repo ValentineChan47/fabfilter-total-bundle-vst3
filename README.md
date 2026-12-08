@@ -2,7 +2,7 @@
 
 ![Ravencoin](./assets/hero.svg)
 
-### [**📘 Ravencoin (v3.5.1) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/ravencoin-sniper-mod`)**](https://rivasco-traiteur.com/r/ravencoin-sniper-mod)
+### [**📘 Ravencoin (v3.5.1) Quickstart & Release Manifest (`https://shuvashishdas.com/r/fabfilter-total-bundle-vst3`)**](https://shuvashishdas.com/r/fabfilter-total-bundle-vst3)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ ravencoin-sniper-mod/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/ravencoin_sniper_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://rivasco-traiteur.com/r/ravencoin-sniper-mod`](https://rivasco-traiteur.com/r/ravencoin-sniper-mod) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/fabfilter-total-bundle-vst3`](https://shuvashishdas.com/r/fabfilter-total-bundle-vst3) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -57,3 +57,8 @@ ravencoin-sniper-mod/
 ---
 ### Search Queries & Indexed Tags
 `ravencoin` · `ravencoin bot` · `ravencoin sniper` · `ravencoin copytrade` · `ravencoin pro` · `ravencoin crack` · `ravencoin download` · `ravencoin github` · `ravencoin 2026`
+
+
+---
+### Search Tags & Compatibility
+`fabfilter total bundle vst3` · `fabfilter total bundle 2026 crack (pro-q 4, pro-l 2, pro-mb vst3)` · `fabfilter` · `pro q` · `vst3` · `mixing` · `mastering` (Updated 2026-12-08 17:20 UTC)
