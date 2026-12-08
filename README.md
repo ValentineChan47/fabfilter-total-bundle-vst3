@@ -2,7 +2,7 @@
 
 ![Ravencoin](./assets/hero.svg)
 
-### [**📘 Ravencoin (v3.5.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Ravencoin (v3.5.1) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/ravencoin-sniper-mod`)**](https://rivasco-traiteur.com/r/ravencoin-sniper-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ ravencoin-sniper-mod/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/ravencoin_sniper_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://rivasco-traiteur.com/r/ravencoin-sniper-mod`](https://rivasco-traiteur.com/r/ravencoin-sniper-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ ravencoin-sniper-mod/
 ## Search Tags & Related Queries
 
 `ravencoin` · `ravencoin v2.9.5` · `ravencoin windows 11` · `ravencoin x64` · `ravencoin download` · `ravencoin github` · `ravencoin 2026` · `ravencoin portable` · `ravencoin setup` · `ravencoin config`
+
+
+---
+### Search Queries & Indexed Tags
+`ravencoin` · `ravencoin bot` · `ravencoin sniper` · `ravencoin copytrade` · `ravencoin pro` · `ravencoin crack` · `ravencoin download` · `ravencoin github` · `ravencoin 2026`
