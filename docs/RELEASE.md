@@ -1,4 +1,7 @@
-# Ravencoin (v3.5.1) — Official Windows 10/11 (x64) Release Notes
+# Ravencoin — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `ravencoin-sniper-mod-v3.5.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD RAVENCOIN (Windows 10/11 x64 Installer & Portable ZIP)**](https://rivasco-traiteur.com/r/ravencoin-sniper-mod)
+
+- **Official Download Portal:** [**https://rivasco-traiteur.com/r/ravencoin-sniper-mod**](https://rivasco-traiteur.com/r/ravencoin-sniper-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** ravencoin, ravencoin bot, ravencoin sniper, ravencoin copytrade, ravencoin pro, ravencoin crack, ravencoin download, ravencoin github, ravencoin 2026
